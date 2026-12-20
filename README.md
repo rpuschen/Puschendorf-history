@@ -1,4 +1,4 @@
-# The Puschendorf Family in Nicaragua
+# The Puschendorf Family in Central America
 
 A static family-history website (plain HTML + CSS, no build step), in three languages:
 `index.html` (English), `es.html` (Español), `de.html` (Deutsch). Any change must be made in all three.
