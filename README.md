@@ -8,6 +8,11 @@ Analytics: `analytics.js` loads Google Tag Manager (container `GTM-PB6XLHJN`) on
 clicks Accept on the cookie notice. GTM by itself records nothing: in tagmanager.google.com, add a
 "Google tag" with your GA4 measurement ID (`G-...`) firing on "All Pages", then click Submit / Publish.
 
+## Adding family photos
+Put photos in `images/family/`. Each page has ready-made photo slots marked `PHOTO SLOT`
+(one in "The family", one in "Businesses" for Auto Mercantil). Remove the comment markers
+around the `<figure>`, set the file name, alt text and caption, and do the same in all three pages.
+
 ## Publish on GitHub Pages
 
 **Option A: your personal site (username.github.io)**
