@@ -1,10 +1,11 @@
-/* Google Analytics with a cookie-consent notice (EN / ES / DE).
-   To turn it on, put your measurement ID between the quotes, e.g. "G-ABC123XYZ".
-   While it is empty, nothing is loaded and no notice is shown. */
-var GA_MEASUREMENT_ID = "";
+/* Google Tag Manager with a cookie-consent notice (EN / ES / DE).
+   GTM_CONTAINER_ID is the "GTM-..." container ID. Google Analytics itself is set up
+   as a GA4 tag inside that container at tagmanager.google.com.
+   While the ID is empty, nothing is loaded and no notice is shown. */
+var GTM_CONTAINER_ID = "GTM-PB6XLHJN";
 
 (function () {
-  if (!GA_MEASUREMENT_ID) return;
+  if (!GTM_CONTAINER_ID) return;
   var KEY = "puschendorf-analytics-consent";
   var TEXT = {
     en: { msg: "This site uses Google Analytics cookies to count visitors. Is that OK?", yes: "Accept", no: "Decline" },
@@ -15,14 +16,14 @@ var GA_MEASUREMENT_ID = "";
   var t = TEXT[lang] || TEXT.en;
 
   function loadGA() {
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_MEASUREMENT_ID;
-    document.head.appendChild(s);
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
-    window.gtag("config", GA_MEASUREMENT_ID, { anonymize_ip: true });
+    window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtm.js?id=" + GTM_CONTAINER_ID;
+    document.head.appendChild(s);
   }
 
   var choice = null;

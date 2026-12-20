@@ -4,7 +4,9 @@ A static family-history website (plain HTML + CSS, no build step), in three lang
 `index.html` (English), `es.html` (Español), `de.html` (Deutsch). Any change must be made in all three.
 
 The family tree is a plain nested list in each page (search for `FAMILY TREE`).
-Google Analytics: put your `G-...` ID in `analytics.js`; visitors are asked before it loads.
+Analytics: `analytics.js` loads Google Tag Manager (container `GTM-PB6XLHJN`) only after a visitor
+clicks Accept on the cookie notice. GTM by itself records nothing: in tagmanager.google.com, add a
+"Google tag" with your GA4 measurement ID (`G-...`) firing on "All Pages", then click Submit / Publish.
 
 ## Publish on GitHub Pages
 
