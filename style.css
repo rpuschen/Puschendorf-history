@@ -171,3 +171,19 @@ footer {
   header.hero { background: none; color: var(--ink); }
   a { color: var(--ink); }
 }
+
+figure { margin: 1.8rem 0 0; }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+}
+figcaption {
+  font-size: .85rem;
+  color: var(--muted);
+  margin-top: .5rem;
+  line-height: 1.5;
+}
+section h3 { font-weight: normal; color: var(--accent); margin-top: 1.8rem; }
