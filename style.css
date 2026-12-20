@@ -187,3 +187,75 @@ figcaption {
   line-height: 1.5;
 }
 section h3 { font-weight: normal; color: var(--accent); margin-top: 1.8rem; }
+
+nav.langbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0;
+  background: #5c2e15;
+  padding: 0 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: .85rem;
+  font-weight: 600;
+  letter-spacing: .05em;
+}
+nav.langbar a {
+  color: #fff;
+  text-decoration: none;
+  padding: .45rem .9rem;
+  opacity: .75;
+}
+nav.langbar a:hover { opacity: 1; }
+nav.langbar a[aria-current="page"] {
+  background: var(--accent);
+  opacity: 1;
+}
+@media print { nav.langbar { display: none; } }
+
+/* Family tree */
+.tree { overflow-x: auto; padding: .5rem 0 1rem; }
+.tree ul { list-style: none; margin: 0; padding-left: 1.6rem; position: relative; }
+.tree > ul { padding-left: 0; }
+.tree li { position: relative; padding: .45rem 0 .45rem 1.2rem; }
+.tree > ul > li { padding-left: 0; }
+.tree ul ul > li::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0;
+  border-left: 2px solid var(--rule);
+}
+.tree ul ul > li:last-child::before { bottom: auto; height: 1.6rem; }
+.tree ul ul > li::after {
+  content: ""; position: absolute; left: 0; top: 1.6rem; width: 1rem;
+  border-top: 2px solid var(--rule);
+}
+.p {
+  display: inline-block;
+  vertical-align: top;
+  background: var(--paper);
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  padding: .3rem .7rem;
+  font-size: .95rem;
+  max-width: 22rem;
+}
+.p b { display: block; font-weight: 600; }
+.p small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.4; }
+.p.unverified { border-style: dashed; border-color: #b08a5a; }
+.p.unknown { border-style: dashed; border-color: #bbb; background: var(--band); color: var(--muted); }
+.tree .m { margin: 0 .3rem; color: var(--muted); vertical-align: top; line-height: 2.2; }
+.legend .p { font-size: .8rem; padding: .1rem .6rem; margin-right: .3rem; }
+
+/* Cookie notice (only shown when analytics.js has an ID) */
+.consent {
+  position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 50;
+  max-width: 40rem; margin: 0 auto;
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,.15);
+  padding: .9rem 1rem; display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .9rem;
+}
+.consent p { margin: 0; flex: 1 1 18rem; }
+.consent button {
+  font: inherit; cursor: pointer; border-radius: 4px; padding: .35rem .9rem; margin-left: .4rem;
+  border: 1px solid var(--accent); background: var(--paper); color: var(--accent);
+}
+.consent button.yes { background: var(--accent); color: #fff; }
