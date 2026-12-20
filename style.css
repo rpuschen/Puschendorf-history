@@ -259,3 +259,4 @@ nav.langbar a[aria-current="page"] {
   border: 1px solid var(--accent); background: var(--paper); color: var(--accent);
 }
 .consent button.yes { background: var(--accent); color: #fff; }
+.p.family { border-color: #4f6b4a; }
