@@ -262,3 +262,12 @@ nav.langbar a[aria-current="page"] {
 .p.family { border-color: #4f6b4a; }
 .note.tradition p { margin: 0 0 .6rem; }
 .note.tradition p:last-child { margin-bottom: 0; }
+
+/* Footnotes in "In Roland's words" */
+sup.fn { font-size: .7em; line-height: 0; }
+sup.fn a { text-decoration: none; padding: 0 .15em; }
+.footnotes { margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: .5rem; font-size: .9rem; color: var(--ink); }
+.footnotes h3 { font-size: 1.1rem; }
+.footnotes ol { padding-left: 1.4rem; }
+.footnotes li { margin-bottom: .6rem; }
+.footnotes a.back { text-decoration: none; }
