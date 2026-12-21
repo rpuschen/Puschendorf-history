@@ -341,3 +341,5 @@ form.feedback button[disabled] { opacity: .5; cursor: default; }
 form.feedback .hp { position: absolute; left: -9999px; }
 .form-status { margin: 0; font-style: italic; }
 footer a { color: var(--muted); }
+/* v2.3 album photos */
+figure.small img { max-width: 22rem; margin: 0 auto; }
